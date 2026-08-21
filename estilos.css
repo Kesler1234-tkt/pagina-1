@@ -1,0 +1,24 @@
+header {
+    background-color: rgb(215, 10, 147);
+    margin-top: auto;
+    height: 300px;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    padding-top: 100px;
+}
+footer p {
+    background-color: rgb(61, 36, 161);
+    height: 75px;
+
+}
+body {
+    text-align: center;
+    background-color: rgb(204, 236, 21);
+}
+img {
+    width: 300px;
+    height: 200px;
+}
